@@ -1,0 +1,7 @@
+[package]
+name = "words"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+termprint = { git = "https://github.wdf.sap.corp/hanalytics-techoffice/termprint.git" }
